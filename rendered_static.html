@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reglamento SENA — Snapshot</title>
+  <style>
+    :root{--muted:#6b7280;--accent:#2563eb}
+    body{font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;margin:0;padding:20px;background:#f7fafc;color:#111}
+    .container{max-width:980px;margin:0 auto}
+    .card{background:white;border-radius:8px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,.06);margin-bottom:16px}
+    header h1{margin:0;font-size:22px}
+    header p{margin:6px 0 0;color:var(--muted)}
+    .controls{display:flex;gap:12px;align-items:center}
+    .input{padding:8px 10px;border:1px solid #e5e7eb;border-radius:6px;min-width:220px}
+    .select{padding:8px 10px;border:1px solid #e5e7eb;border-radius:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+    .rule-card{display:flex;justify-content:space-between;gap:12px;padding:12px;border:1px solid #eef2ff;border-radius:8px}
+    .rule-meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+    .btn{padding:8px 10px;border-radius:6px;border:0;cursor:pointer}
+    .btn-complaint{background:#2563eb;color:white}
+    .status{font-size:12px;color:var(--muted)}
+    .footer{font-size:13px;color:var(--muted);text-align:center;padding:18px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <h1>Reglamento SENA</h1>
+      <p>Lista de normas y cumplimiento</p>
+    </header>
+
+    <div class="card">
+      <div class="controls" role="region" aria-label="controles de filtrado">
+        <input class="input" type="search" placeholder="Buscar por título o categoría..." aria-label="Buscar normas por texto" />
+        <select class="select" aria-label="Filtrar por categoría">
+          <option>All</option>
+          <option>Presentación</option>
+          <option>Identificación</option>
+          <option>Responsabilidad</option>
+          <option>Convivencia</option>
+          <option>Normas generales</option>
+        </select>
+        <div style="margin-left:auto">0 / 5 cumplidas</div>
+      </div>
+
+      <div style="margin-top:12px;margin-bottom:12px">
+        <div style="height:10px;background:#e6eef8;border-radius:8px;overflow:hidden">
+          <div style="height:10px;width:0%;background:#10b981"></div>
+        </div>
+        <div style="font-size:12px;color:var(--muted);margin-top:6px">0% cumplido</div>
+      </div>
+
+      <div class="grid" role="list" aria-label="Lista de normas">
+
+        <article class="rule-card card" role="listitem" aria-labelledby="r-1-title">
+          <div style="text-align:left">
+            <div class="rule-meta">Presentación</div>
+            <h3 id="r-1-title" style="margin:0 0 6px 0">Uso del uniforme</h3>
+            <p style="margin:0;color:var(--muted)">El uniforme debe estar completo y limpio durante la jornada educativa.</p>
+            <div style="margin-top:8;font-size:13px;color:var(--muted)">Tip: revisa las evidencias asociadas en la plataforma.</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8;align-items:flex-end">
+            <button class="btn btn-complaint" aria-pressed="false" aria-label="Marcar como compliant: Uso del uniforme">Marcar</button>
+            <div class="status">Estado: pendiente</div>
+          </div>
+        </article>
+
+        <article class="rule-card card" role="listitem" aria-labelledby="r-2-title">
+          <div style="text-align:left">
+            <div class="rule-meta">Identificación</div>
+            <h3 id="r-2-title" style="margin:0 0 6px 0">Carné visible</h3>
+            <p style="margin:0;color:var(--muted)">El carné debe portarse visible en todo momento dentro de las instalaciones.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8;align-items:flex-end">
+            <button class="btn btn-complaint" aria-pressed="false" aria-label="Marcar como compliant: Carné visible">Marcar</button>
+            <div class="status">Estado: pendiente</div>
+          </div>
+        </article>
+
+        <article class="rule-card card" role="listitem" aria-labelledby="r-3-title">
+          <div style="text-align:left">
+            <div class="rule-meta">Responsabilidad</div>
+            <h3 id="r-3-title" style="margin:0 0 6px 0">Puntualidad</h3>
+            <p style="margin:0;color:var(--muted)">Llegar a la hora indicada para iniciar actividades académicas y prácticas.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8;align-items:flex-end">
+            <button class="btn btn-complaint" aria-pressed="false" aria-label="Marcar como compliant: Puntualidad">Marcar</button>
+            <div class="status">Estado: pendiente</div>
+          </div>
+        </article>
+
+        <article class="rule-card card" role="listitem" aria-labelledby="r-4-title">
+          <div style="text-align:left">
+            <div class="rule-meta">Convivencia</div>
+            <h3 id="r-4-title" style="margin:0 0 6px 0">Respeto</h3>
+            <p style="margin:0;color:var(--muted)">Tratar con respeto a docentes, compañeros y personal administrativo.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8;align-items:flex-end">
+            <button class="btn btn-complaint" aria-pressed="false" aria-label="Marcar como compliant: Respeto">Marcar</button>
+            <div class="status">Estado: pendiente</div>
+          </div>
+        </article>
+
+        <article class="rule-card card" role="listitem" aria-labelledby="r-5-title">
+          <div style="text-align:left">
+            <div class="rule-meta">Normas generales</div>
+            <h3 id="r-5-title" style="margin:0 0 6px 0">Seguridad</h3>
+            <p style="margin:0;color:var(--muted)">Cumplir con las normas de seguridad en talleres y zonas prácticas.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8;align-items:flex-end">
+            <button class="btn btn-complaint" aria-pressed="false" aria-label="Marcar como compliant: Seguridad">Marcar</button>
+            <div class="status">Estado: pendiente</div>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="margin-top:12px;color:var(--muted);font-size:13px">No hay resultados — muestra vacía cuando el filtro no devuelve normas.</div>
+    </div>
+
+    <footer class="footer">Proyecto de ejemplo — Reglamento SENA • Hecho con React</footer>
+  </div>
+</body>
+</html>
